@@ -1,71 +1,31 @@
 # Splendid New Year
 
-> An opulent Lunar New Year theme plugin for NextTodo · v1.1.0
+[简体中文](README.md)
 
-Bring NextTodo into a lantern-lit Spring Festival courtyard: the header is a gilded frame crowded with crimson lanterns, red plum blossoms, peonies, golden folding fans and auspicious clouds; kumquat branches, firecrackers, koi, peonies and painted pavilions frame the sides, with misty mountains and a pavilion in the distance. Light mode is warm gold-flecked rice paper at dawn; dark mode is a vermilion-lacquer night lit by fireworks — the fullest, most joyful and most auspicious side of Chinese New Year poured into your to-do list.
+**Gilded Lanterns.** Tasselled lanterns frame twin carp and peonies on apricot brocade in light mode or deep garnet in dark mode.
 
-## Highlights
+## How to use
 
-- **Two modes**:
-  - Light "Vermilion & Gold": ivory rice-paper surfaces with dark chestnut ink, vermilion primary and champagne-gold accents; a richly painted header of lanterns and plum blossoms, surrounded by kumquats, peonies, folding fans, gold ingots and clouds, with a golden lion-dance head and distant pavilion along the bottom.
-  - Dark "Lantern Night": deep date-red and lacquer-black night with glowing lanterns and fireworks in the header; golden peonies, ingots, fans and sparks below; wine-dark cards with gilded rounded-square checkboxes and a vermilion active pill.
-- **Two festive palettes** (Appearance → Theme options → Festive palette):
-  - **Vermilion & Gold**: vermilion red, champagne gold and chestnut ink — the classic Chinese New Year.
-  - **Celadon & Gold**: celadon jade green with pale gold, like spring tea in a celadon cup (the artwork stays the same New Year courtyard; UI accents turn jade green).
-- **Hand-drawn festive icons**: 23 rounded linear SVGs — a red lantern for Today, plum-blossom calendar, copper-coin folder, Chinese knot for Plugins, eight-ray gear settings, five-point star, bell reminder, hourglass, diamond tag and more. The plugin icon is a deep vermilion tile with a double gold ring, a glowing red lantern, golden star and tassels, accented with gold auspicious clouds.
-- **Gilded medallion empty state**: a circular gilded lantern medallion with a transparent circular mask — in light mode an ivory-and-gold roundel holding a red lantern, plum blossoms, peonies, fan, gold ingots and red envelopes; in dark mode a glowing lantern surrounded by fireworks and warm light, like a lacquer tray floating on the page.
-- **Festive finish**: card radius 20 / control 14 / dialog 28; warm inset shadows; glassy springy controls at 112%; vermilion rounded-square checkboxes like seal stamps; brush-calligraphy titles at weight 600 with 4px tracking; completing a task triggers a `burst` effect with a deep date-red, gold-lettered Undo toast.
-- **Drum-and-cracker sounds**: three originally synthesized WAVs for done, unlock and clear — a small hall drum, little gong, crisp firecracker and golden chime; guzheng-style pentatonic arpeggios; and a closing big gong with glockenspiel chords.
-- **14 jewel-toned folder colors**: vermilion, amber, antique gold, bright yellow, pine green, peacock teal, glacier blue, violet, peony pink, walnut brown and more.
+1. If you have a plugin zip, open **Me → Plugins → Add plugin → Install from file** in NextTodo and select it. On desktop, look under **Account & settings** for Plugins and Appearance.
+2. Once installed, open **Appearance** and select **Splendid New Year**. This theme has no separate page and requires no additional permissions.
 
-## Screenshots
+## Settings
 
-| Phone light | Phone dark | Phone detail |
-| --- | --- | --- |
-| `screenshots/phone-light.png` | `screenshots/phone-dark.png` | `screenshots/phone-detail.png` |
+- **Mode**: follow the system or choose Light or Dark to change the background artwork.
+- **Task layout**: Brocade cards (default), Paper list, Compact list or Spacious cards.
+- **Checkbox**: Rounded seal, Ring or Filled dot.
+- **Done effect**: Burst (default), Ink stroke, Bounce or None.
 
-| Desktop light | Appearance & palette |
-| --- | --- |
-| `screenshots/desktop-light.png` | `screenshots/appearance.png` |
+## FAQ
 
-## Install
+**Which licences cover the artwork, sounds and fonts?**
 
-1. Download `NextTodo-锦绣新春主题-1.1.0.zip` (or grab it from GitHub Releases).
-2. In NextTodo open **Me → Plugins → Add plugin → Install from file** and pick the zip.
-3. Go to **Me → Appearance** and select **Splendid New Year**.
-4. Under **Theme options → Festive palette** choose **Vermilion & Gold** or **Celadon & Gold**; under **Mode** choose System / Light / Dark.
-
-On desktop, plugins and appearance live under **Account & settings**.
-
-## Development
-
-```bash
-npm install
-npm run build        # produces dist/plugin.zip
-npm run check -- --strict
-```
-
-This is a manifest-only plugin (`plugin.json` plus images, fonts, icons and sounds) with no page scripts:
-
-- `plugin.json` — manifest, colors, style tokens and asset references
-- `images/` — New Year courtyard backgrounds, header frames and medallion empty state (WebP)
-- `fonts/` — Ma Shan Zheng and ZCOOL XiaoWei WOFF2 files plus both OFL texts
-- `icons/` — 23 themed SVG icons plus the plugin icon `icon.svg`
-- `sounds/` — `done.wav`, `unlock.wav`, `clear.wav`
-- `screenshots/` — verified captures (390×844 phone, 1280×860 desktop)
-- `.github/workflows/release.yml` — pushing a `v*` tag builds and publishes a GitHub Release
-
-Tag the repository with the same version as `plugin.json` (e.g. `v1.1.0`); the tag notes become the changelog.
-
-## Artwork & font licensing
-
-- **Illustrations**: the New Year courtyard and lantern-night backgrounds, header frames and medallion empty state were generated with AI and processed locally (proportional scaling, gradient fades, circular transparency masks); they may be used and redistributed with this plugin.
+- **Illustrations**: original vector drawings of lanterns, peonies, twin carp and brocade patterns, exported as WebP.
 - **Icons & sounds**: all SVGs and WAVs are original to this project (sounds synthesized in Python).
-- **Fonts**: this theme uses two open-source Chinese fonts licensed under the SIL Open Font License 1.1 — free for personal and commercial use, including embedding in this theme and redistribution with the plugin; the fonts themselves may not be sold. Both were converted from the official TTF to WOFF2 for loading without glyph modification:
+- **Font**: Ma Shan Zheng for titles (SIL Open Font License 1.1). Body text uses the system font.
   - **Titles**: Ma Shan Zheng (马善政毛笔楷书), Copyright 2018 The Ma Shan Zheng Project Authors (https://github.com/googlefonts/mashanzheng)
-  - **Body**: ZCOOL XiaoWei (站酷小薇体), Copyright 2018 The ZCOOL XiaoWei Project Authors (https://github.com/googlefonts/zcool-xiaowei)
 
-  **Ma Shan Zheng license text** (`fonts/OFL-MaShanZheng.txt`):
+  **Ma Shan Zheng license text**:
 
 ```text
 Copyright 2018 The Ma Shan Zheng Project Authors (https://github.com/googlefonts/mashanzheng)
@@ -163,7 +123,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
 
-  **ZCOOL XiaoWei license text** (`fonts/OFL-ZCOOLXiaoWei.txt`):
+  **ZCOOL XiaoWei license text**:
 
 ```text
 Copyright 2018 The ZCOOL XiaoWei Project Authors (https://github.com/googlefonts/zcool-xiaowei/)
@@ -260,7 +220,5 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
-
-## License
 
 The manifest, icons and sound code are MIT-licensed (see `LICENSE`); the fonts follow SIL OFL 1.1 above.

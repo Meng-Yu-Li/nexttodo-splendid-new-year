@@ -1,41 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <defs>
-    <radialGradient id="bg" cx="50%" cy="34%" r="80%">
-      <stop offset="0" stop-color="#AE1D28"/>
-      <stop offset=".55" stop-color="#7D1019"/>
-      <stop offset="1" stop-color="#3D070C"/>
-    </radialGradient>
-    <radialGradient id="lan" cx="46%" cy="42%" r="62%">
-      <stop offset="0" stop-color="#FFD98A"/>
-      <stop offset=".35" stop-color="#FF6A48"/>
-      <stop offset=".75" stop-color="#D51F2A"/>
-      <stop offset="1" stop-color="#8E0E18"/>
-    </radialGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFEFB8"/>
-      <stop offset=".55" stop-color="#E9BE62"/>
-      <stop offset="1" stop-color="#B8862F"/>
-    </linearGradient>
-  </defs>
-  <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#bg)"/>
-  <rect x="4.3" y="4.3" width="39.4" height="39.4" rx="10" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity=".95"/>
-  <circle cx="24" cy="24" r="16.3" fill="none" stroke="url(#gold)" stroke-width="1.05" opacity=".85"/>
-  <circle cx="24" cy="24" r="14.15" fill="none" stroke="#F3D488" stroke-width=".6" stroke-dasharray="1.3 2" opacity=".85"/>
-  <g fill="none" stroke="#F4D182" stroke-width="1" stroke-linecap="round" opacity=".9">
-    <path d="M10.4 30.6c1.4-1.6 3-1.6 3.4-.2.3 1.1-1 1.7-1.7.9"/>
-    <path d="M34.2 30.2c1-1.4 2.7-1.4 3.1-.2.3 1-1 1.6-1.6.8"/>
-  </g>
-  <g fill="#FFE2A0" opacity=".95">
-    <circle cx="11.2" cy="13.2" r=".55"/><circle cx="36.8" cy="14.6" r=".55"/><circle cx="9.6" cy="20.2" r=".45"/><circle cx="38.4" cy="21.8" r=".45"/><circle cx="13.4" cy="35.4" r=".45"/><circle cx="35.6" cy="35.8" r=".45"/>
-  </g>
-  <path d="M24 7.6v4.3" stroke="url(#gold)" stroke-width="1.3" stroke-linecap="round"/>
-  <ellipse cx="24" cy="23.2" rx="8" ry="9" fill="url(#lan)" stroke="#F5D68A" stroke-width=".7"/>
-  <path d="M20.6 15c-1.4 5.4-1.4 10.8 0 16.2M27.4 15c1.4 5.4 1.4 10.8 0 16.2M24 14.2v18" fill="none" stroke="#F9DE9E" stroke-width=".55" opacity=".55"/>
-  <rect x="19.9" y="12.4" width="8.2" height="2.7" rx="1.05" fill="url(#gold)"/>
-  <rect x="20.4" y="31.3" width="7.2" height="2.4" rx=".95" fill="url(#gold)"/>
-  <circle cx="24" cy="35.3" r="1.35" fill="#F5D486"/>
-  <g stroke="#F3CE7C" stroke-width="1.15" stroke-linecap="round">
-    <path d="M24 36.6v5"/><path d="M22.1 37.3l-.7 4.2"/><path d="M25.9 37.3l.7 4.2"/>
-  </g>
-  <polygon points="24.00,6.25 24.82,8.27 27.00,8.43 25.33,9.83 25.85,11.95 24.00,10.80 22.15,11.95 22.67,9.83 21.00,8.43 23.18,8.27" fill="#FFE08A" stroke="#D9A84A" stroke-width=".4" stroke-linejoin="round" opacity=".95"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M17 10V5H31V10M17 10H31C38 10 43 15 43 22S38 34 31 34H17C10 34 5 29 5 22S10 10 17 10Z"/>
+  <path d="M20 10C13 15 13 29 20 34M28 10C35 15 35 29 28 34"/>
+  <path d="M17 34V39H31V34M24 39V45"/>
 </svg>
